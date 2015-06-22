@@ -1,6 +1,5 @@
 2015-06-22 11:00
-summary: Optimize your Development Time with Tools + Types
-tinyurl.com/AngularTodayTomorrow
+[Summary: Optimize your Development Time with Tools + Types](tinyurl.com/AngularTodayTomorrow)
 
 What to consider throughout app lifecycle
  * tools: es5, es6, TS
