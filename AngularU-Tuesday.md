@@ -25,7 +25,22 @@
  - real time data [tool: firebase](https://www.firebase.com/docs/web/libraries/angular/)
  - mobile controls [tool: cordova/ng-cordova](http://ngcordova.com/)
 
+-- lunch -- 
+
 ## Directives
+`<cheesy-antecdote>
+<heavy-handed-message/>
+</cheesy-antecdote>` 
+
+3 types of directives we write and use in Angular 1.x: 
+ 1. Components: is an element, has a template (custom widgets). Building blocks of your app.
+ 2. Decorators: attribute-only (`ng-whatever`). Adds behavior to a DOM node.
+ 3. Structural/Templates: attribute-only, transcludes + manipulates DOM contents. (`ng-repeat`, `ng-if`, ...)
+
+2 types of "directives" in Angular 2 (terrible name):
+ 1. `@Component`: same as Angular 1, is an element, has a template.
+ 2. `@Directive`: attribute-only, no template (like a decorator, but name has been reserved)
+ 3. transcludy-templates: technically still around, just don't have a fancy name (`*ng-for`)
 
 ## ZURB
 
