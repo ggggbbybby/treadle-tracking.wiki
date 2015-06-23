@@ -52,3 +52,7 @@ Summary: Controllers(A1)-> Component-Based Controllers + Observables (A1.4) -> C
  - alternatives: SEAN (sql), SKAN (Koa), SAD (.NET)
 
 # Upgrading the Web
+ - everything is terrible boohoo
+ - HDTV model: analog -> digital upgrade
+ - basically 1994 if we could rewind and go make better decisions: public keys instead of urls, json/tcp instead of http
+ - basically ActiveX, but so sooper secure you guys it's really ok
