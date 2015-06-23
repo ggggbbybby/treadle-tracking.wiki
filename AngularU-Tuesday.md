@@ -53,14 +53,13 @@ github.com/zurb/foundation-apps
 [slides](bit.ly/AngularU-d3)
 
 ## A Token Walks Into a SPA...
+[Resources](AUZE.RO/AUTH-ANGULARU)
 - cookies + CORS is not happy family
 - [json web tokens for auth](http://jwt.io)
 
 #### Token Auth Flow: EasyPeas!
-[Resources](AUZE.RO/AUTH-ANGULARU)
 - on login, create JWT and send it to browser, stored in local storage
 - browser sends JWT in Authorization Header, server checks JWT against known secret
 - on logout, delete JWT from local storage
 - within router, redirect to login unless JWT exists
-
 
