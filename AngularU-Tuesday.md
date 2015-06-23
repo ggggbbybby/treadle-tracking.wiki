@@ -28,9 +28,7 @@
 -- lunch -- 
 
 ## Directives
-`<cheesy-antecdote>
-<heavy-handed-message/>
-</cheesy-antecdote>` 
+`<intro cheesy-antecdote heavy-handed-message></intro>` 
 
 3 types of directives we write and use in Angular 1.x: 
  1. Components: is an element, has a template (custom widgets). Building blocks of your app.
