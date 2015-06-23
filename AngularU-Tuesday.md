@@ -16,7 +16,14 @@
 
 #### Data-Driven - future 2.x, form built automagically from data 
 
-## Prototyping
+## Crazy Fast Prototyping
+ - Use prototyping to ensure your users want what you're building
+ - IIA: Tom Chi (see ted talks) - rapid iterations based on external feedback (literally a few minutes per version)
+ - [DEMO](https://github.com/jacobscarter/angular-crazy-fast-prototyping)
+ - base app [tool: ionic](http://ionicframework.com/)
+ - form components [tool: formly](https://github.com/formly-js/angular-formly)
+ - real time data [tool: firebase](https://www.firebase.com/docs/web/libraries/angular/)
+ - mobile controls [tool: cordova/ng-cordova](http://ngcordova.com/)
 
 ## Directives
 
