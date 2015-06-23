@@ -42,8 +42,25 @@
  2. `@Directive`: attribute-only, no template (like a decorator, but name has been reserved)
  3. transcludy-templates: technically still around, just don't have a fancy name (`*ng-for`)
 
-## ZURB
+## `Foundation` for Apps
+github.com/zurb/foundation-apps
+- flexbox yay
+- frontmatter: generate ui-router config + controller(maybe?) from json, including animation presets
+- drop-in components: semantic, intuitive html
+- looks nifty!
 
 ## D3
+[slides](bit.ly/AngularU-d3)
 
-## Tokens
+## A Token Walks Into a SPA...
+- cookies + CORS is not happy family
+- [json web tokens for auth](http://jwt.io)
+
+#### Token Auth Flow: EasyPeas!
+[Resources](AUZE.RO/AUTH-ANGULARU)
+- on login, create JWT and send it to browser, stored in local storage
+- browser sends JWT in Authorization Header, server checks JWT against known secret
+- on logout, delete JWT from local storage
+- within router, redirect to login unless JWT exists
+
+
